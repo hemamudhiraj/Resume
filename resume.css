@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+.resume {
+    width: 900px;
+    margin: 30px auto;
+    display: flex;
+    background: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.left {
+    width: 35%;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+.right {
+    width: 65%;
+    padding: 30px;
+}
+
+h1 {
+    margin: 0;
+}
+
+h2 {
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+.left h2 {
+    border-bottom: 2px solid white;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.section {
+    margin-bottom: 20px;
+}
+
+.profile {
+    margin-bottom: 30px;
+}
+
+.contact, .skills, .languages {
+    margin-bottom: 20px;
+}
